@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Serion Health Brand Palette */
+    --background: 44 40% 96%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    /* Primary: Rich Golden Glossy #B8860B */
+    --primary: 43 90% 35%;
+    --primary-foreground: 44 40% 96%;
+    --primary-glow: 43 85% 45%;
+    --primary-soft: 43 55% 80%;
+
+    /* Secondary: Sunrise Coral #FF6F61 */
+    --secondary: 13 100% 69%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 44 20% 92%;
+    --muted-foreground: 0 0% 30%;
+
+    /* Accent: Rich Warm Gold #FFC145 */
+    --accent: 44 85% 55%;
+    --accent-foreground: 0 0% 10%;
+    --accent-soft: 44 65% 90%;
+
+    /* Success: Strong teal for achievements */
+    --success: 180 85% 35%;
+    --success-foreground: 0 0% 98%;
+    --success-soft: 180 65% 88%;
+
+    /* Warning: Warm Gold variant for attention */
+    --warning: 44 78% 60%;
+    --warning-foreground: 0 0% 10%;
+    --warning-soft: 44 65% 92%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 44 40% 96%;
+
+    --border: 44 20% 88%;
+    --input: 44 20% 88%;
+    --ring: 43 85% 38%;
+
+    /* Serion-specific emotional design tokens */
+    --trust-golden: 43 85% 38%;
+    --sunrise-coral: 13 100% 69%;
+    --warm-gold: 44 78% 60%;
+    --soft-beige: 44 40% 96%;
+    --confidence-golden: 43 75% 28%;
+    --serion-cream: 44 35% 96%;
+
+    /* Serion brand gradients with glossy teal */
+    --gradient-hero: linear-gradient(180deg, hsl(172 95% 22%) 0%, hsl(172 85% 28%) 30%, hsl(172 75% 35%) 60%, hsl(172 65% 45%) 100%);
+    --gradient-sunrise: linear-gradient(45deg, hsl(44 78% 60%) 0%, hsl(13 100% 69%) 100%);
+    --gradient-trust: linear-gradient(180deg, hsl(44 40% 96%) 0%, hsl(44 30% 92%) 100%);
+    --gradient-warmth: linear-gradient(135deg, hsl(44 40% 96%) 0%, hsl(44 78% 60%) 100%);
+    --gradient-confidence: linear-gradient(135deg, hsl(207 100% 20%) 0%, hsl(220 45% 18%) 100%);
+
+    /* Serion shadows with sunrise glow */
+    --shadow-trust: 0 4px 20px -4px hsl(207 100% 20% / 0.15);
+    --shadow-confidence: 0 8px 35px -8px hsl(207 100% 20% / 0.25);
+    --shadow-elevated: 0 20px 60px -20px hsl(207 100% 20% / 0.35);
+    --shadow-warm: 0 4px 20px -4px hsl(13 100% 69% / 0.15);
+    --shadow-glow: 0 0 40px hsl(44 78% 60% / 0.3);
+
+    /* Smooth, trust-building transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --transition-gentle: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-confident: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.875rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode with soothing, professional tones */
+    --background: 220 45% 8%;
+    --foreground: 185 25% 92%;
+
+    --card: 220 35% 12%;
+    --card-foreground: 185 25% 92%;
+
+    --popover: 220 35% 12%;
+    --popover-foreground: 185 25% 92%;
+
+    --primary: 185 65% 45%;
+    --primary-foreground: 220 45% 8%;
+    --primary-glow: 185 75% 55%;
+    --primary-soft: 185 45% 25%;
+
+    --secondary: 220 25% 18%;
+    --secondary-foreground: 185 25% 92%;
+
+    --muted: 220 25% 18%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 155 55% 40%;
+    --accent-foreground: 220 45% 8%;
+    --accent-soft: 155 35% 20%;
+
+    --success: 180 85% 35%;
+    --success-foreground: 220 45% 8%;
+    --success-soft: 180 65% 18%;
+
+    --warning: 45 75% 60%;
+    --warning-foreground: 220 45% 8%;
+    --warning-soft: 45 65% 15%;
+
+    --destructive: 0 65% 60%;
+    --destructive-foreground: 220 45% 8%;
+
+    --border: 220 25% 18%;
+    --input: 220 25% 18%;
+    --ring: 185 65% 45%;
+
+    /* Dark mode gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(185 65% 25%) 0%, hsl(210 55% 25%) 50%, hsl(155 55% 25%) 100%);
+    --gradient-trust: linear-gradient(180deg, hsl(220 45% 8%) 0%, hsl(185 25% 12%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(155 55% 25%) 0%, hsl(185 55% 25%) 100%);
+
+    --shadow-trust: 0 4px 20px -4px hsl(185 65% 25% / 0.3);
+    --shadow-confidence: 0 8px 35px -8px hsl(185 65% 25% / 0.4);
+    --shadow-elevated: 0 20px 60px -20px hsl(185 65% 25% / 0.5);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair font-semibold;
+  }
+
+  /* Hover animations for all cards and boxes */
+  .hover-lift {
+    @apply transition-all duration-300 ease-out hover:shadow-elevated hover:-translate-y-1 hover:scale-[1.02];
+  }
+
+  .hover-glow {
+    @apply transition-all duration-300 ease-out hover:shadow-glow hover:shadow-primary/20;
+  }
+
+  .hover-scale {
+    @apply transition-transform duration-200 ease-out hover:scale-105;
+  }
+
+  .hover-smooth {
+    @apply transition-all duration-300 ease-out hover:shadow-lg hover:-translate-y-0.5;
+  }
+}
